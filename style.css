@@ -149,9 +149,7 @@ body {
 }
 
 
-.hidden{
-    display: none;
-}
+
 /*common classs end*/
 
 #hero {
@@ -301,6 +299,7 @@ font-size: 14px;
         /*android device landscape 569-768*/
         /* er besi font choto korle baje lagbe*/
         @media screen and (max-width:768px){
+
             #hero-container{
                 flex-direction: column;
                 text-align: center;
@@ -354,13 +353,22 @@ font-size: 14px;
         }
         /*android device potrait 320px*/
         
-        @media screen and (max-width:568px){
+        @media screen and (max-width:568px)
+        
+        {
+            
+            
             .container{
             width: 98%;
               
-}              
+} 
+#hero-image{
+    width: 100%;
+    min-height: auto;
+}             
  #hero-image img{
                width: 100%;
+                max-width: 320px;
               
     
             }
